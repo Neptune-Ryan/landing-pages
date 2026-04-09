@@ -1,0 +1,288 @@
+/* ========================================
+   DESKTOP PAGE 4 - CONFIRMATION
+   Raw px — NOT converted by PostCSS
+   ======================================== */
+
+.dt-page-confirm {
+  background: #000;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* --- Background (shared with page2/3) --- */
+.dt-page-confirm .dt-form-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.dt-page-confirm .dt-glow {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+}
+
+.dt-page-confirm .dt-glow-purple {
+  width: 500px;
+  height: 500px;
+  left: -100px;
+  top: 100px;
+  background: rgba(108, 17, 175, 0.15);
+  filter: blur(75px);
+}
+
+.dt-page-confirm .dt-glow-cyan {
+  width: 400px;
+  height: 400px;
+  right: -80px;
+  bottom: 200px;
+  background: rgba(0, 218, 243, 0.12);
+  filter: blur(60px);
+}
+
+/* --- Logo --- */
+.dt-page-confirm .dt-neptune-logo {
+  position: relative;
+  z-index: 10;
+  padding: 36px 0 0 42px;
+}
+
+.dt-page-confirm .dt-neptune-logo img {
+  width: 130px;
+  height: 34px;
+}
+
+/* --- Container --- */
+.dt-confirm-container {
+  position: relative;
+  z-index: 10;
+  max-width: 942px;
+  margin: 60px auto 0;
+  padding: 0 24px;
+}
+
+/* --- Header --- */
+.dt-confirm-header {
+  margin-bottom: 43px;
+}
+
+.dt-confirm-phase {
+  color: #00daf3;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3.6px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.dt-confirm-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 60px;
+}
+
+.dt-confirm-title-white {
+  color: #fff;
+}
+
+.dt-confirm-title-gradient {
+  background: linear-gradient(90deg, #a7c8ff, #00daf3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* --- Identity Card --- */
+.dt-identity-card {
+  background: #121319;
+  border-left: 6px solid #00daf3;
+  border-radius: 17px;
+  padding: 40px 52px;
+  box-shadow: 0 43px 87px rgba(0, 0, 0, 0.8);
+  margin-bottom: 40px;
+}
+
+.dt-identity-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.dt-identity-icon {
+  flex-shrink: 0;
+}
+
+.dt-identity-header span {
+  color: #c3c6d1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.dt-identity-fields {
+  display: flex;
+  gap: 60px;
+}
+
+.dt-identity-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dt-identity-label {
+  color: #c3c6d1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.dt-identity-value {
+  color: #a7c8ff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 35px;
+}
+
+.dt-identity-value--email {
+  color: rgba(212, 227, 255, 0.8);
+  font-size: 23px;
+  font-weight: 500;
+}
+
+/* --- Action Buttons --- */
+.dt-confirm-actions {
+  display: flex;
+  gap: 17px;
+  align-items: center;
+}
+
+.dt-page-confirm .confirm-privacy {
+  font-size: 9px;
+  letter-spacing: 0.9px;
+  line-height: 13.5px;
+  padding: 24px 42px;
+}
+
+.dt-page-confirm .dt-form-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  background: linear-gradient(11deg, #2563eb 0%, #7c3aed 50%, #1e40af 100%);
+  border-radius: 9999px;
+  border: none;
+  padding: 18px 46px;
+  box-shadow: 0 0 43px rgba(167, 200, 255, 0.3);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.dt-page-confirm .dt-form-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 60px rgba(167, 200, 255, 0.4);
+}
+
+.dt-page-confirm .dt-form-btn:active {
+  transform: scale(0.97);
+  box-shadow: 0 0 30px rgba(167, 200, 255, 0.2);
+}
+
+.dt-ghost-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: #d4e3ff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: #24252d;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9999px;
+  padding: 18px 36px;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+
+.dt-ghost-btn:hover {
+  background: #2e2f3a;
+  transform: scale(1.02);
+}
+
+.dt-ghost-btn:active {
+  transform: scale(0.97);
+}
+
+/* --- Waves --- */
+.dt-confirm-waves {
+  position: relative;
+  z-index: 10;
+  height: 60px;
+  margin-top: 80px;
+}
+
+.dt-page-confirm .dt-wave {
+  position: absolute;
+  bottom: 0;
+  left: -7px;
+  width: calc(100% + 14px);
+  height: 55px;
+}
+
+.dt-page-confirm .dt-wave-offset {
+  bottom: -13px;
+}
+
+/* --- Bottom Icon --- */
+.dt-page-confirm .dt-bottom-icon {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 140px 60px 0;
+}
+
+.dt-page-confirm .dt-bottom-icon img {
+  width: 116px;
+  height: 116px;
+}
+
+/* --- Toast --- */
+.dt-toast-error {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: rgba(255, 60, 60, 0.9);
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 12px;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.dt-toast-error--visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
