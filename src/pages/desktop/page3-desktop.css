@@ -1,0 +1,14 @@
+/* ========================================
+   DESKTOP PAGE 3 - EMAIL INPUT
+   Imports shared form styles from page2-desktop.css
+   via the TS import chain. Only overrides here.
+   ======================================== */
+
+/* Page 3 overrides — purple card border, same title gradient as page 2 */
+.dt-page-email .dt-input-wrap:focus-within {
+  border-color: rgba(166, 140, 255, 0.3);
+}
+
+.dt-page-email .dt-input {
+  caret-color: #a68cff;
+}

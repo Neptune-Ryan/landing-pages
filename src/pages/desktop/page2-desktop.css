@@ -1,0 +1,294 @@
+/* ========================================
+   DESKTOP PAGE 2 - NAME INPUT
+   Raw px — NOT converted by PostCSS
+   ======================================== */
+
+.dt-page {
+  background: #000;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* --- Background --- */
+.dt-form-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.dt-page .dt-glow {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+}
+
+.dt-page .dt-glow-purple {
+  width: 500px;
+  height: 500px;
+  left: -100px;
+  top: 200px;
+  background: rgba(108, 17, 175, 0.35);
+  filter: blur(75px);
+  animation: dtGlowBreathe 2.5s ease-in-out infinite, dtGlowDrift1 10s ease-in-out infinite;
+}
+
+.dt-page .dt-glow-cyan {
+  width: 400px;
+  height: 400px;
+  right: -80px;
+  bottom: 100px;
+  background: rgba(0, 218, 243, 0.25);
+  filter: blur(60px);
+  animation: dtGlowBreathe 2s ease-in-out 0.5s infinite, dtGlowDrift2 8s ease-in-out infinite;
+}
+
+@keyframes dtGlowBreathe {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.1; }
+}
+
+@keyframes dtGlowDrift1 {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(40vw, -15vh); }
+  40% { transform: translate(60vw, 20vh); }
+  60% { transform: translate(20vw, 40vh); }
+  80% { transform: translate(50vw, 10vh); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes dtGlowDrift2 {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-40vw, -25vh); }
+  50% { transform: translate(-20vw, 30vh); }
+  75% { transform: translate(-50vw, -10vh); }
+  100% { transform: translate(0, 0); }
+}
+
+/* --- Logo --- */
+.dt-page .dt-neptune-logo {
+  position: relative;
+  z-index: 10;
+  padding: 36px 0 0 42px;
+}
+
+.dt-page .dt-neptune-logo img {
+  width: 130px;
+  height: 34px;
+}
+
+/* --- Form Container --- */
+.dt-form-container {
+  position: relative;
+  z-index: 10;
+  max-width: 942px;
+  margin: 80px auto 0;
+  padding: 0 24px;
+}
+
+/* --- Form Card --- */
+.dt-form-card {
+  backdrop-filter: blur(9px);
+  background: rgba(17, 17, 17, 0.9);
+  border-radius: 17px;
+  padding: 46px 52px 58px;
+  box-shadow: 0 43px 87px rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+}
+
+.dt-form-card--cyan {
+  border-left: 6px solid #00daf3;
+}
+
+.dt-form-card--purple {
+  border-left: 6px solid #a68cff;
+}
+
+/* --- Back Button --- */
+.dt-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #abaab1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  margin-bottom: 32px;
+  width: fit-content;
+  transition: color 0.15s ease;
+}
+
+.dt-back-btn:hover {
+  color: #fff;
+}
+
+.dt-back-btn:hover svg path {
+  stroke: #fff;
+}
+
+/* --- Progress --- */
+.dt-progress {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.dt-progress-track {
+  flex: 1;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.dt-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #625eee, #0a93fc);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.dt-progress-label {
+  color: #abaab1;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* --- Title --- */
+.dt-form-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 70px;
+  margin-bottom: 48px;
+  min-height: 70px;
+}
+
+.dt-title-white {
+  color: #f8f1fc;
+}
+
+.dt-title-gradient {
+  background: linear-gradient(to right, #b69fff, #00e3fd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Typewriter cursor */
+.dt-form-title .tw-cursor {
+  color: #00daf3;
+  -webkit-text-fill-color: #00daf3;
+  font-weight: 300;
+  animation: none;
+}
+
+.dt-form-title .tw-cursor--blink {
+  animation: dt-blink 0.6s step-end infinite;
+}
+
+.dt-form-title .tw-cursor--out {
+  animation: dt-fade-out 0.3s forwards;
+}
+
+@keyframes dt-blink {
+  50% { opacity: 0; }
+}
+
+@keyframes dt-fade-out {
+  to { opacity: 0; }
+}
+
+/* --- Input --- */
+.dt-input-section {
+  margin-bottom: 40px;
+}
+
+.dt-input-wrap {
+  backdrop-filter: blur(20px);
+  background: rgba(40, 36, 47, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 0 24px;
+  transition: border-color 0.15s ease;
+}
+
+.dt-input-wrap:focus-within {
+  border-color: rgba(0, 218, 243, 0.3);
+}
+
+.dt-input-wrap--error {
+  border-color: rgba(255, 80, 80, 0.5);
+}
+
+.dt-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 20px 0;
+  caret-color: #00daf3;
+}
+
+.dt-input::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.dt-input-error {
+  color: #ff6b6b;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 12px;
+  padding-left: 2px;
+}
+
+/* --- Circular Button (mobile style) --- */
+.dt-circular-btn-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.dt-circular-btn {
+  width: 128px;
+  height: 128px;
+  border-radius: 9999px;
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.03);
+  background-image: var(--img-button-bg);
+  background-size: 80%;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 50px rgba(8, 112, 184, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.dt-circular-btn:hover {
+  box-shadow: 0 0 70px rgba(8, 112, 184, 0.5);
+  transform: scale(1.05);
+}
+
+.dt-circular-btn:active {
+  transform: scale(0.92);
+  box-shadow: 0 0 30px rgba(8, 112, 184, 0.5);
+}

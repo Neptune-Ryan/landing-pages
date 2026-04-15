@@ -1,0 +1,10 @@
+export { default as bottomLogo } from './bottom-logo.svg';
+export { default as buttonBg } from './button-bg.svg';
+export { default as neptuneLogo } from './neptune-logo.svg';
+export { default as iconCalendar } from './icon-calendar.svg';
+export { default as iconLocation } from './icon-location.svg';
+export { default as iconPin } from './icon-pin.svg';
+export { default as dtCalendar } from './dt-calendar.svg';
+export { default as dtClock } from './dt-clock.svg';
+export { default as dtNav } from './dt-nav.svg';
+export { default as wave } from './wave.svg';
