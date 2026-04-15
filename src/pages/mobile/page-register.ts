@@ -71,7 +71,7 @@ export const pageRegister: RouteHandler = {
         </div>
 
         <div class="register-hero">
-          <h1 class="register-hero-title">MANDATORY<br>INFORMATION</h1>
+          <h1 class="register-hero-title">YOUR<br>INFORMATION</h1>
         </div>
 
         <div class="register-form" id="register-form">
